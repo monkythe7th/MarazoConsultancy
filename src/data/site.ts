@@ -4,8 +4,8 @@ export interface NavItem {
 }
 
 export const siteConfig = {
-  name: "Bricks, Sand & TLB Hire",
-  tagline: "Quality building bricks, bulk sand deliveries, and reliable TLB plant hire.",
+  name: "Marazo Consultancy",
+  tagline: "Quality building bricks, bulk sand deliveries, and reliable TLB plant hire. Specialising in construction needs.",
   currency: "LSL",
   currencySymbol: "M",
   locale: "en-LS",
