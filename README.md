@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Brick, Sand & TLB Hire Website
 
 Directory scaffolding for a building materials and plant hire website selling bricks and sand and renting out a Tractor-Loader-Backhoe (TLB).
@@ -61,3 +62,7 @@ Directory scaffolding for a building materials and plant hire website selling br
    ```bash
    npm run dev
    ```
+=======
+# MarazoConsultancy
+Marazo consultancy website, specialising in construction needs.
+>>>>>>> f98ea45ca7af817dd184b55d4220a853ea01dbe9
